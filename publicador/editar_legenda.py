@@ -15,13 +15,26 @@ res, falhou = {}, False
 if ed.get("facebook"):
     tok = os.environ["META_TOKEN"]
     fid = ed["facebook"]
-    for campo in ("description", "message"):  # vídeo/reel usa description; post usa message
+    from publicar import PAGINA_ID
+    alvos = []
+    pid = fid if "_" in fid else f"{PAGINA_ID}_{fid}"
+    try:  # o reel vira post da página; a legenda fica no vídeo anexado
+        at = chamar("GET", f"{API}/{pid}?fields=attachments%7Btarget%7D&access_token={urllib.parse.quote(tok)}")
+        for a in at.get("attachments", {}).get("data", []):
+            if a.get("target", {}).get("id"):
+                alvos.append((a["target"]["id"], "description"))
+    except ErroMeta as e:
+        print("  sem anexos:", str(e)[:200])
+    alvos += [(pid, "message"), (fid, "description")]
+    res["facebook"] = "erro: nenhum alvo"
+    for alvo, campo in alvos:
         try:
-            chamar("POST", f"{API}/{fid}", dados={campo: ed["legenda"], "access_token": tok})
-            res["facebook"] = f"ok ({campo})"
+            chamar("POST", f"{API}/{alvo}", dados={campo: ed["legenda"], "access_token": tok})
+            res["facebook"] = f"ok ({alvo} {campo})"
             break
         except ErroMeta as e:
             res["facebook"] = f"erro: {str(e)[:300]}"
+            print(f"  {alvo} {campo}: {str(e)[:200]}")
     falhou |= not res["facebook"].startswith("ok")
 
 if ed.get("youtube"):
