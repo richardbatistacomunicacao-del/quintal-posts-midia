@@ -1,0 +1,39 @@
+name: Editar legenda publicada
+
+on:
+  workflow_dispatch:
+    inputs:
+      arquivo:
+        description: "Arquivo em edicoes/ (ex.: edicoes/2026-12-10-marcus-cide.json)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  editar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            edicoes
+            publicador
+      - name: Editar Facebook e YouTube
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          ARQUIVO: ${{ inputs.arquivo }}
+        run: |
+          case "$ARQUIVO" in edicoes/*.json) ;; *) echo "arquivo inválido"; exit 1;; esac
+          falhou=0
+          python3 publicador/editar_legenda.py "$ARQUIVO" || falhou=1
+          git config user.name "publicador-quintal"
+          git config user.email "publicador@users.noreply.github.com"
+          git add edicoes
+          git diff --cached --quiet || { git commit -q -m "edição de legenda: resultado"; for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done; }
+          exit $falhou
