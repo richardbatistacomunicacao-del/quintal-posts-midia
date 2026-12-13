@@ -1,0 +1,20 @@
+{
+ "2026-12-12-linkedin-advisor": {
+  "tentativas": 0,
+  "status": "ok",
+  "detalhe": "agendado via Typefully (draft 12611663), publicado 12/12 11:01",
+  "quando": "2026-12-12T10:42:00Z"
+ },
+ "2026-12-12-linkedin-case": {
+  "tentativas": 0,
+  "status": "ok",
+  "detalhe": "não publicado: agendamento interrompido por reinício; pulado para não postar notícia velha",
+  "quando": "2026-12-13T09:40:00Z"
+ },
+ "2026-12-12-linkedin-almoco": {
+  "tentativas": 0,
+  "status": "ok",
+  "detalhe": "não publicado: agendamento interrompido por reinício; pulado para não postar notícia velha",
+  "quando": "2026-12-13T09:40:00Z"
+ }
+}
