@@ -7,14 +7,14 @@
  },
  "2026-12-15-linkedin-case": {
   "tentativas": 0,
-  "status": "erro",
-  "detalhe": "Typefully draft 12696728 com status error (provável cota grátis esgotada); não publicado",
-  "quando": "2026-12-15T15:15:00Z"
+  "status": "ok",
+  "detalhe": "publicado via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7538702810448650240/",
+  "quando": "2026-12-15T16:10:00Z"
  },
  "2026-12-15-linkedin-almoco": {
   "tentativas": 0,
-  "status": "erro",
-  "detalhe": "Typefully draft 12696627 com status error (provável cota grátis esgotada); não publicado",
-  "quando": "2026-12-15T15:15:00Z"
+  "status": "ok",
+  "detalhe": "publicado via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7538702577585086464/",
+  "quando": "2026-12-15T16:10:00Z"
  }
 }
