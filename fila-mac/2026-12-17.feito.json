@@ -1,0 +1,8 @@
+{
+ "2026-12-17-linkedin-advisor": {
+  "tentativas": 1,
+  "status": "erro",
+  "detalhe": "Zapier: Authentication Error; conexão LinkedIn sumiu no Zapier, precisa reconectar",
+  "quando": "2026-12-17T11:24:37.841192Z"
+ }
+}
