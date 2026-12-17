@@ -1,14 +1,14 @@
 {
  "2026-12-17-linkedin-advisor": {
-  "tentativas": 2,
+  "tentativas": 3,
   "status": "ok",
-  "detalhe": "publicado via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539314211429113856/",
-  "quando": "2026-12-17T13:03:40.568377+00:00"
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539334273170845696/ (antes saiu no perfil pessoal: urn:li:share:7539314211429113856)",
+  "quando": "2026-12-17T14:23:31.492217+00:00"
  },
  "2026-12-17-linkedin-case": {
-  "tentativas": 1,
+  "tentativas": 2,
   "status": "ok",
-  "detalhe": "publicado via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539314351153815553/",
-  "quando": "2026-12-17T13:03:40.568377+00:00"
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539334355161276417/ (antes saiu no perfil pessoal: urn:li:share:7539314351153815553)",
+  "quando": "2026-12-17T14:23:31.492217+00:00"
  }
 }
