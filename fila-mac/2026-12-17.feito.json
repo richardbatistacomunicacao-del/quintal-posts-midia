@@ -1,8 +1,14 @@
 {
  "2026-12-17-linkedin-advisor": {
+  "tentativas": 2,
+  "status": "ok",
+  "detalhe": "publicado via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539314211429113856/",
+  "quando": "2026-12-17T13:03:40.568377+00:00"
+ },
+ "2026-12-17-linkedin-case": {
   "tentativas": 1,
-  "status": "erro",
-  "detalhe": "Zapier: Authentication Error; conexão LinkedIn sumiu no Zapier, precisa reconectar",
-  "quando": "2026-12-17T11:24:37.841192Z"
+  "status": "ok",
+  "detalhe": "publicado via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539314351153815553/",
+  "quando": "2026-12-17T13:03:40.568377+00:00"
  }
 }
