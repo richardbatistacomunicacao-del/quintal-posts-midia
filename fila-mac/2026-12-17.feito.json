@@ -10,5 +10,11 @@
   "status": "ok",
   "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7539334355161276417/ (antes saiu no perfil pessoal: urn:li:share:7539314351153815553)",
   "quando": "2026-12-17T14:23:31.492217+00:00"
+ },
+ "2026-12-17-linkedin-almoco": {
+  "tentativas": 0,
+  "status": "pulado",
+  "detalhe": "não publicado: sessão reiniciou às 12:37; não postado depois para não sair notícia velha",
+  "quando": "2026-12-18T07:53:01.040215+00:00"
  }
 }
