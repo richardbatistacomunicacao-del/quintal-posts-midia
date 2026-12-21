@@ -4,5 +4,11 @@
   "status": "ok",
   "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7540733189787443200/ (atrasado: saiu ~08:01 BRT por reinício da sessão)",
   "quando": "2026-12-21T11:01:32Z"
+ },
+ "2026-12-21-linkedin-socio": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7540733283202985984/",
+  "quando": "2026-12-21T11:01:55Z"
  }
 }
