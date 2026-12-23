@@ -189,5 +189,45 @@
   },
   "tentativas": 1,
   "publicado_em": "2026-12-22T15:30:56+00:00"
+ },
+ {
+  "id": "2026-12-22T23:41-carrossel-extra-brasil-busca",
+  "quando": "2026-12-22T23:41:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-07.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-08.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-09.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-slide-10.jpg"
+  ],
+  "capa": null,
+  "legenda": "Estudo compartilhado por Vivianne Vilela, uma grande referência para nós: o que o Brasil busca no Google, hora a hora.\n\nÀs 5h, o pico é de “oração da manhã”. Ao meio-dia, “marmita”. Às 19h, “pizzaria”. Às 23h, “solidão”. E às 3h, “insônia” e “empréstimo negativado”.\n\nSão 90 termos do Google Trends, entre 12 e 19 de dezembro de 2026. O gráfico mostra quando cada busca sobe, não quantas pessoas buscaram.\n\nE o que isso muda para a sua marca? O horário pede outra conversa. De manhã, ajude a resolver. No almoço, facilite a escolha. À noite, venda a ocasião. De madrugada, informe e acolha, sem criar urgência em cima da aflição de ninguém.\n\nSe a madrugada anda pesada para você, o CVV conversa de graça, 24 horas, pelo 188.\n\nSalva para consultar quando for montar o calendário de conteúdo.\n\nEm que hora do dia a sua empresa é mais útil para o cliente?\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFontes: Google Trends; inspiração do gráfico: visualized.in\n\n#comportamentodoconsumidor #googletrends #crescimentoempresarial #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "O que o Brasil busca no Google, hora a hora"
+ },
+ {
+  "id": "2026-12-22T23:41-short-extra-brasil-busca",
+  "quando": "2026-12-22T23:41:00-03:00",
+  "tipo": "reel",
+  "redes": [
+   "youtube"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-22/extra-brasil-busca-short.mp4"
+  ],
+  "capa": null,
+  "legenda": "Estudo compartilhado por Vivianne Vilela, uma grande referência para nós. Os horários de pico de 90 buscas no Brasil e o que eles ensinam para a comunicação da sua empresa.\n\nO gráfico mostra quando cada busca sobe, não quantas pessoas buscaram.\n\nFontes: Google Trends, 12 a 19/12/2026; inspiração do gráfico: visualized.in\n\n#comportamentodoconsumidor #googletrends #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "O que o Brasil busca no Google, hora a hora"
  }
 ]
