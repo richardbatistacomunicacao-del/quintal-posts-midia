@@ -1,0 +1,14 @@
+{
+ "2026-12-24-linkedin-advisor": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7541830201190830080/",
+  "quando": "2026-12-24T11:40:45.198082Z"
+ },
+ "2026-12-23-linkedin-artigo": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7541830336767496192/",
+  "quando": "2026-12-24T11:41:21.614956+00:00"
+ }
+}
