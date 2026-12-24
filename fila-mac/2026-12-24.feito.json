@@ -22,5 +22,11 @@
   "status": "ok",
   "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7541890032299806721/",
   "quando": "2026-12-24T15:38:30.636265+00:00"
+ },
+ "2026-12-24-linkedin-alerta": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7541923658454290432/",
+  "quando": "2026-12-24T17:52:09.935491+00:00"
  }
 }
