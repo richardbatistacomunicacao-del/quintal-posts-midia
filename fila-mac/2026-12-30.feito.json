@@ -22,5 +22,11 @@
   "status": "ok",
   "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7544027306663641089/ (atrasado, 02:00 travou na aprovacao)",
   "quando": "2026-12-30T12:45:00Z"
+ },
+ "2026-12-30-linkedin-almoco": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7544064656802484224/",
+  "quando": "2026-12-30T15:38:00Z"
  }
 }
