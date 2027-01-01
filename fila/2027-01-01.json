@@ -92,5 +92,108 @@
   },
   "tentativas": 1,
   "publicado_em": "2027-01-01T08:07:11+00:00"
+ },
+ {
+  "id": "2027-01-01T07:30-carrossel-advisor",
+  "quando": "2027-01-01T07:30:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/01-advisor-slide-07.jpg"
+  ],
+  "capa": null,
+  "legenda": "Teto do MEI: segundo a Agência Brasil, desde 1º de janeiro o limite de faturamento anual para ser microempreendedor individual passou de R$ 81 mil para R$ 110 mil, e sobe para R$ 140 mil em 2028. Também começa hoje o perdão automático das dívidas previdenciárias do MEI com a União, sem pedido nem taxa. Para manter o benefício, quem segue ativo precisa pagar em dia o DAS de janeiro a junho de 2027.\n\nNa sua empresa: se você saiu do MEI por faturar mais, converse com o contador sobre o novo teto. E se contrata MEI, confira se a relação não é de emprego.\n\nManda para um MEI que você conhece.\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFotos: Rovena Rosa / Agência Brasil; Pexels, foto 3750207; Pexels, foto 3184339; Pexels, foto 9052138; Pexels, foto 3183150; Pexels, foto 5668858\n\n#mei #impostos #empreendedorismo #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "Teto do MEI sobe para R$ 110 mil a partir de 1º de janeiro: o que muda para quem fatura ma"
+ },
+ {
+  "id": "2027-01-01T08:30-story-marketing",
+  "quando": "2027-01-01T08:30:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/02-marketing-slide-01-story.jpg"
+  ],
+  "capa": null,
+  "legenda": "",
+  "colaboradores": [],
+  "titulo": "Anvisa libera produtos Ypê fabricados em 2025: como uma marca volta depois da suspensão"
+ },
+ {
+  "id": "2027-01-01T09:30-carrossel-case",
+  "quando": "2027-01-01T09:30:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/03-case-slide-07.jpg"
+  ],
+  "capa": null,
+  "legenda": "Excesso de energia: segundo a Agência Brasil, o ONS pretende implantar em 2027 o Erag, mecanismo automático para reduzir a geração em situações excepcionais de excesso de energia. A micro e minigeração distribuída já passa de 56 GW em 2026 e deve chegar a 73 GW até 2031. A implantação envolve 15 distribuidoras, com planos até 15 de janeiro e conclusão prevista até 31 de março. O ONS também recebeu 159 pedidos de data centers, somando 18 GW.\n\nO que ensina: crescer sem controle gera desperdício. Estoque, agenda e equipe precisam crescer no ritmo das vendas.\n\nManda para quem cuida da operação aí.\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFotos: Fernando Frazão / Agência Brasil; Pexels, foto 356036; Pexels, foto 9875441; Paulo Pinto / Agência Brasil; Pexels, foto 6393013; Pexels, foto 3184292\n\n#energia #gestao #negocios #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "Energia solar demais: ONS prepara mecanismo para cortar geração em excesso"
+ },
+ {
+  "id": "2027-01-01T12:20-carrossel-almoco",
+  "quando": "2027-01-01T12:20:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-07.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-08.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-09.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-10.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-11.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/04-almoco-slide-12.jpg"
+  ],
+  "capa": null,
+  "legenda": "Resumo do almoço: as 10 notícias de negócios para ler antes de voltar à mesa.\n\nAdvisor: o split payment começa opcional e só entre empresas, de forma gradual. A Receita extinguiu o fator de ajuste na regularização de obras de pessoa física, explicou a habilitação de exportadoras para suspender IBS e CBS, e a dispensa de biometria em benefícios foi estendida até 30 de junho.\n\nMercado: juros menores na Faixa 3 do Minha Casa, Minha Vida, novo prazo para a pista de Noronha e 159 pedidos de data centers no sistema elétrico.\n\nMarca: a Ypê teve produtos de 2025 liberados pela Anvisa.\n\nComportamento: Porto Alegre decretou emergência após vendaval, e corridas da virada abriram as metas de 2027.\n\nManda para quem não teve tempo de ler as notícias hoje.\n\nQual dessas mexe mais com a sua empresa?\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFotos: Pexels, foto 3184465; Pexels, foto 699122; Pexels, foto 8296981; Pexels, foto 41071398; Marcello Casal Jr. / Agência Brasil; Pexels, foto 607812; Marcelo Krause / ICMBio; Pexels, foto 1181244; Pexels, foto 3755440; Gustavo Garbino / PMPA; Paulo Pinto / Agência Brasil; Arquivo pessoal / Richard Batista\n\n#noticias #resumododia #negocios #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "Resumo do Almoço: split payment, obras, exportadoras, biometria, MCMV, Noronha, data cente"
+ },
+ {
+  "id": "2027-01-01T13:30-story-dica",
+  "quando": "2027-01-01T13:30:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-01/05-dica-slide-01-story.jpg"
+  ],
+  "capa": null,
+  "legenda": "",
+  "colaboradores": [],
+  "titulo": "Janeiro: 3 metas simples para a empresa começar 2027 no controle"
  }
 ]
