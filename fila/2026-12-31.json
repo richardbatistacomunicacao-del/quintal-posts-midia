@@ -284,5 +284,21 @@
   },
   "tentativas": 1,
   "publicado_em": "2026-12-31T15:26:49+00:00"
+ },
+ {
+  "id": "2026-12-31T23:40-story-ano-novo",
+  "quando": "2026-12-31T23:33:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2026-12-31/99-ano-novo-story.jpg"
+  ],
+  "capa": null,
+  "legenda": "",
+  "colaboradores": [],
+  "titulo": "Feliz 2027 da Quintal (story)"
  }
 ]
