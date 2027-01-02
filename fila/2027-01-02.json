@@ -92,5 +92,92 @@
   },
   "tentativas": 1,
   "publicado_em": "2027-01-02T08:06:46+00:00"
+ },
+ {
+  "id": "2027-01-02T07:30-carrossel-advisor",
+  "quando": "2027-01-02T07:30:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/01-advisor-slide-07.jpg"
+  ],
+  "capa": null,
+  "legenda": "Pacote fiscal: segundo a Agência Brasil, a Lei Complementar 239/2026 soma mais 10 pontos ao corte linear de benefícios tributários federais, que chega a 20%. No Imposto de Renda, vale desde 1º de janeiro; para PIS, Cofins, CSLL e IPI, a partir de 1º de março. Simples Nacional e Zona Franca de Manaus estão entre os regimes preservados. A Lei 15.888 eleva a CSLL dos bancos de 20% para 25%, cria a Cide-Digital de 5% sobre a receita de big techs e cobra IR de 5% sobre LCI, LCA, CRI, CRA, FII e Fiagro.\n\nNa sua empresa: se usa algum benefício federal, peça ao contador o cálculo do impacto. E revise onde o caixa está aplicado.\n\nManda para o seu contador.\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFotos: Rafa Neddermeyer / Agência Brasil; Pexels, foto 3183150; Pexels, foto 6801648; Pexels, foto 3184339; Pexels, foto 5668858; Pexels, foto 3750207\n\n#impostos #pacotefiscal #empresas #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "Pacote fiscal: corte de benefícios tributários chega a 20% e novos tributos começam em 202"
+ },
+ {
+  "id": "2027-01-02T08:30-story-marketing",
+  "quando": "2027-01-02T08:30:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/02-marketing-slide-01-story.jpg"
+  ],
+  "capa": null,
+  "legenda": "",
+  "colaboradores": [],
+  "titulo": "Anvisa apreende bioestimulador falsificado após alerta da própria fabricante"
+ },
+ {
+  "id": "2027-01-02T09:30-carrossel-case",
+  "quando": "2027-01-02T09:30:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/03-case-slide-07.jpg"
+  ],
+  "capa": null,
+  "legenda": "Público 60+: segundo a Agência Brasil, brasileiros com mais de 60 anos estão traçando planos para 2027 e para os próximos anos, de viagens a cursos. Pelo IBGE, a fatia da população com mais de 60 passou de 12,3% em 2015 para 16,6% em 2025, e a expectativa de vida ao nascer chegou a 76,9 anos.\n\nO que ensina: revise se atendimento, site e comunicação acolhem esse público. Quem ignora o 60+ perde venda.\n\nManda para quem cuida do marketing aí.\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFotos: Valter Campanato / Agência Brasil; Marcello Casal Jr. / Agência Brasil; Pexels, foto 3184418; Pexels, foto 3184292\n\n#longevidade #consumidor #marketing #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "Brasileiros 60+ fazem planos para 2027: o cliente que muita empresa ainda ignora"
+ },
+ {
+  "id": "2027-01-02T12:20-carrossel-almoco",
+  "quando": "2027-01-02T12:20:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-01.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-02.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-03.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-04.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-05.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-06.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-07.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-08.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-09.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-10.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-11.jpg",
+   "https://raw.githubusercontent.com/richardbatistacomunicacao-del/quintal-posts-midia/main/2027-01-02/04-almoco-slide-12.jpg"
+  ],
+  "capa": null,
+  "legenda": "Resumo do almoço: as 10 notícias de negócios para ler antes de voltar à mesa.\n\nAdvisor: Receita e Comitê Gestor instalaram o comitê que vai unificar a interpretação do IBS e da CBS, a Dirbi ganhou 38 itens a partir de janeiro, a CBS fica fora da receita do lucro presumido e o repasse do Sistema S à União dobra.\n\nMercado: multas de trânsito passam a chegar pelo celular e janeiro terá chuva acima da média em parte do país.\n\nMarca: Receita apreende 63 toneladas de mochilas falsificadas, e a Galderma denuncia lotes falsos do Sculptra.\n\nComportamento: idosos fazem planos para muitos anos, e estudo da Fiocruz liga o calor às quedas de energia.\n\nManda para quem não teve tempo de ler as notícias hoje.\n\nQual dessas mexe mais com a sua empresa?\n\nSiga @_quintaldenegocios: marca, mercado e números para a sua empresa crescer, todo dia.\n\nEntre em contato\nLink na Bio\n\nFotos: Pexels, foto 3184465; Pexels, foto 699122; Pexels, foto 8296981; Pexels, foto 41071398; Pexels, foto 3856440; Rafa Neddermeyer / Agência Brasil; Paulo Pinto / Agência Brasil; Pexels, foto 5632402; Pexels, foto 1666067; Pexels, foto 3760067; Arquivo pessoal / Richard Batista\n\n#noticias #resumododia #negocios #brandandgrowth #quintaldenegocios",
+  "colaboradores": [],
+  "titulo": "Resumo do Almoço: comitê do IBS e CBS, Dirbi, lucro presumido, Sistema S, multas digitais,"
  }
 ]
