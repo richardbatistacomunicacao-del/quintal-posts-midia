@@ -4,5 +4,23 @@
   "status": "ok",
   "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7545130903560400897/",
   "quando": "2027-01-02T14:16:37+00:00"
+ },
+ "2027-01-02-linkedin-advisor": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7545131819806146561/",
+  "quando": "2027-01-02T14:20:51+00:00"
+ },
+ "2027-01-02-linkedin-case": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7545131902895308800/",
+  "quando": "2027-01-02T14:20:51+00:00"
+ },
+ "2027-01-02-linkedin-almoco": {
+  "tentativas": 1,
+  "status": "ok",
+  "detalhe": "publicado pagina Quintal via Zapier: https://www.linkedin.com/feed/update/urn:li:share:7545131968619765760/",
+  "quando": "2027-01-02T14:20:51+00:00"
  }
 }
